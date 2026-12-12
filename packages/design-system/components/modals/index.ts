@@ -1,0 +1,1 @@
+export const modalPatterns = ["confirmation", "scanner", "payment", "ai-explanation"] as const;

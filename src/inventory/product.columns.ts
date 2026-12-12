@@ -1,0 +1,1 @@
+export const productColumns = ["SKU", "code-barres", "désignation", "catégorie", "marque", "coût", "prix vente", "TVA", "stock", "batch", "expiration", "fournisseur", "entrepôt", "seuil alerte"] as const;

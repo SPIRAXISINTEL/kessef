@@ -1,0 +1,1 @@
+export const layouts = ["cockpit", "floating-sidebar", "pos-touch", "pda-scanner", "executive-mobile"] as const;

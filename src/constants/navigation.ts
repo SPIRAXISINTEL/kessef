@@ -1,0 +1,15 @@
+export const mainMenu = [
+  "Tableau de bord",
+  "Comptabilité",
+  "Fiscalité",
+  "Inventaire",
+  "WMS Entrepôt",
+  "POS Caisse",
+  "CRM Clients",
+  "Achats Fournisseurs",
+  "RH & Paie",
+  "IA Opérationnelle",
+  "Analytics BI",
+  "Administration",
+  "Paramètres",
+] as const;

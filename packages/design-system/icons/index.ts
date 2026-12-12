@@ -1,0 +1,1 @@
+export const iconSets = ["navigation", "warehouse", "pos", "accounting", "ai", "alerts"] as const;

@@ -1,0 +1,1 @@
+export const moroccanFiscalModules = ["TVA", "DGI", "E-facture", "TPI", "Déclarations", "Archives"] as const;

@@ -1,0 +1,1 @@
+export const componentCharts = ["sparkline", "area", "bar", "heatmap", "radar"] as const;

@@ -1,0 +1,1 @@
+export const customerFields = ["client", "telephone", "ice", "if", "ville", "fidelite", "historiqueAchats"] as const;

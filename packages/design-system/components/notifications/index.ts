@@ -1,0 +1,1 @@
+export const notificationPatterns = ["toast", "feed", "critical-banner", "sync-status"] as const;

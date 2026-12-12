@@ -1,0 +1,1 @@
+export const cardVariants = ["glass", "floating", "interactive", "realtime"] as const;

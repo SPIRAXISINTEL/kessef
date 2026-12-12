@@ -1,0 +1,1 @@
+export const executiveKpis = ["chiffre_affaires", "marge_brute", "ventes_pos", "stock_critique", "alertes_fiscales", "performance_entrepot", "previsions_ia"] as const;

@@ -1,0 +1,1 @@
+export const notificationChannels = ["alertes critiques", "tickets SAV", "synchronisation", "rapports", "IA"] as const;

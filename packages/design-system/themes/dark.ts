@@ -1,0 +1,1 @@
+export const darkTheme = { name: "dark", background: "#0F172A", card: "#111827CC", text: "#F8FAFC" } as const;

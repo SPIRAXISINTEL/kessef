@@ -1,0 +1,9 @@
+[data-theme="dark"] {
+  --kessef-background: #0f172a;
+  --kessef-card: #111827cc;
+  --kessef-text: #f8fafc;
+}
+
+[dir="rtl"] {
+  direction: rtl;
+}

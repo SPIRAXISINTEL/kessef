@@ -1,0 +1,1 @@
+export const warehouseComponents = ["warehouse-map", "zone-card", "dock-status", "slot-meter"] as const;

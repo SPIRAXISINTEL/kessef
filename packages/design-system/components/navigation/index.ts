@@ -1,0 +1,1 @@
+export const navigationComponents = ["top-navbar", "floating-sidebar", "route-tabs", "quick-actions"] as const;

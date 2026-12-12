@@ -1,0 +1,1 @@
+export const warehouseUi = ["zone-block", "aisle-map", "heatmap", "scanner-status", "floor-selector"] as const;

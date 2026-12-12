@@ -1,0 +1,1 @@
+export const tableVariants = ["data-grid", "accounting", "inventory", "audit"] as const;

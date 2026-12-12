@@ -1,0 +1,1 @@
+export const aiComponents = ["forecast-card", "risk-card", "recommendation-card", "confidence-meter"] as const;

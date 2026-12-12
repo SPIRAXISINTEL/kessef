@@ -1,0 +1,1 @@
+export const procurementWorkflows = ["Fournisseurs", "Commandes", "Réceptions", "Contrats"] as const;

@@ -1,0 +1,4 @@
+.warehouse-zone {
+  border-radius: 28px;
+  transition: transform 220ms ease, box-shadow 220ms ease;
+}

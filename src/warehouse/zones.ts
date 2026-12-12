@@ -1,0 +1,1 @@
+export const warehouseZones = ["Produits frais", "Produits surgelés", "Électronique", "Hygiène beauté", "Boissons", "Textile", "Automobile", "Fournitures bureau"] as const;

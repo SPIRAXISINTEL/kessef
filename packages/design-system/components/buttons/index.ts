@@ -1,0 +1,1 @@
+export const buttonVariants = ["primary", "secondary", "ghost", "danger", "ai"] as const;

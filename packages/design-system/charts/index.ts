@@ -1,0 +1,1 @@
+export const chartPresets = ["kpi-sparkline", "warehouse-heatmap", "branch-comparison", "forecast-band"] as const;

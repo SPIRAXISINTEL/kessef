@@ -1,0 +1,1 @@
+export const accessibility = { wcag: "2.2", minTouchTarget: 44, highContrast: true, keyboard: true, rtl: true } as const;

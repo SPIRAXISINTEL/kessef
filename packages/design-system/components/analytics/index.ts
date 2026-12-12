@@ -1,0 +1,1 @@
+export const analyticsComponents = ["executive-kpi", "branch-table", "margin-chart", "rotation-map"] as const;

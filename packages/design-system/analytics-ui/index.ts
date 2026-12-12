@@ -1,0 +1,1 @@
+export const analyticsUi = ["kpi-card", "forecast-chart", "heatmap", "franchise-comparison"] as const;

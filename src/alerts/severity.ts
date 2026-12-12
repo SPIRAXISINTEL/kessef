@@ -1,0 +1,1 @@
+export const alertSeverity = ["info", "warning", "danger", "critical", "ai"] as const;

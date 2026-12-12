@@ -1,0 +1,1 @@
+export const paymentMethods = ["Espèces", "Carte", "Crédit", "Bon achat", "Retour", "Facture"] as const;

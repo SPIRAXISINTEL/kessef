@@ -1,0 +1,1 @@
+export const pwaManifest = { name: "KESSEF Enterprise", short_name: "KESSEF", display: "standalone", theme_color: "#1FA7A0" } as const;

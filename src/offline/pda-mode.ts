@@ -1,0 +1,1 @@
+export const pdaMode = { touchTarget: 56, oneHand: true, vibration: true, offlineFirst: true } as const;

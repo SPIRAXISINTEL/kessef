@@ -1,0 +1,1 @@
+export const alertPatterns = ["critical", "warning", "success", "ai"] as const;

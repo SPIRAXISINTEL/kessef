@@ -1,0 +1,1 @@
+export const accountingUi = ["journal-table", "balance-view", "vat-summary", "attachment-cell"] as const;

@@ -1,0 +1,1 @@
+export const posUi = ["product-grid", "cart", "payment-panel", "session-status", "receipt"] as const;

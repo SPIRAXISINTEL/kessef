@@ -1,0 +1,1 @@
+export const payrollMoroccoFields = ["CNSS", "AMO", "IR", "présence", "paie", "congés"] as const;

@@ -1,0 +1,1 @@
+export const lightTheme = { name: "light", background: "#F7F8F5", card: "#FFFFFFCC", text: "#1D2939" } as const;

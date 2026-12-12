@@ -1,0 +1,1 @@
+export const motion = { fast: 160, normal: 240, slow: 420, spring: "cubic-bezier(.2,.8,.2,1)" } as const;

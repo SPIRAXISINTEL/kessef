@@ -1,0 +1,1 @@
+export const offlineQueueEvents = ["scan", "picking", "pos-ticket", "stock-adjustment", "signature"] as const;

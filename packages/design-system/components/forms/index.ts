@@ -1,0 +1,1 @@
+export const formPatterns = ["fiscal-declaration", "product-editor", "journal-entry", "customer-profile"] as const;

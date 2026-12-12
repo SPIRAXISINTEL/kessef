@@ -1,0 +1,1 @@
+export const aiUi = ["confidence-card", "anomaly-alert", "recommendation-panel", "explanation-block"] as const;

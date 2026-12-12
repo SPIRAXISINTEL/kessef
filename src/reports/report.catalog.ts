@@ -1,0 +1,1 @@
+export const reportCatalog = ["ventes", "stock", "marges", "finance", "fiscal", "franchises", "wms"] as const;

@@ -1,0 +1,1 @@
+export const pcgMarocClasses = ["1 Capitaux", "2 Immobilisations", "3 Stocks", "4 Tiers", "5 Financier", "6 Charges", "7 Produits"] as const;

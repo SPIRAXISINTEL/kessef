@@ -1,0 +1,1 @@
+export const auditEvents = ["login", "role.updated", "permission.granted", "api.key.created", "security.alert"] as const;
